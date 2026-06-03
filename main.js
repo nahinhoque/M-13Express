@@ -65,7 +65,7 @@ app.post('/product', (req, res) => {
 });
 
 
-//** */
+//** POST Request With Header Properties*/
 app.post('/login', (req, res) => {
     // Read custom keys from the request headers 
     const username = req.headers['username'];
